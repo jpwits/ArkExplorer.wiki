@@ -28,11 +28,11 @@ Blog refs : .....
 
 ## Create BSP files for the Map
 * The pyramid.map file u created is now a direct translation from the sketcup file, but note that sketchup store it graphics in vertexes (collection of 3 points in space, while game graphics engines prefer brushes collection of 4 points in space, thus to be more block orientated to enhance the game play.
-* To Create this game play file u will need a Radiant tool of some sort to compile it into BSP format, I recommend any of the following, I used NetRadiant 1.5.. , but u can use any of the following
+* To Create this game play file u will need a Radiant tool of some sort to compile it into BSP format, I recommend any of the following, I used NetRadiant 1.5.
 * * Q3Radiant (Original Quake 3 Editor)
 * * GtkRadiant (Mostly recommended)
 * * NetRadiant 1.5.0n (Note all the Radiants are different GUI's on the Q3Radiant Engine - the Quake 3 Editor Engine)
-* * Trenchbroom (Awesome!)
+* * Trenchbroom 2.0.2
 
 Net Radiant comes with a BSP exporter, but also registers your component in quake via Q3Map2(...) which is handy, it creates a Pyramid.pk3 file, which the Quake 3 engine uses.
 [Need details on Q3Map2 here!]
