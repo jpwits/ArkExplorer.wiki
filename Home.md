@@ -38,7 +38,7 @@ Net Radiant comes with a BSP exporter, but also registers your component in quak
 [Need details on Q3Map2 here!]
 Open the pyramid.map file in NetRadiant 
 Build Types:
-        Full Build = Single Bsp + Single Viz + Single light
+       -Full Build = Single Bsp + Single Viz + Single light
 where :
       -Bsp contains the structure (also file extension but viz and light gets added to Pyramid.bsp as well)
       -Viz only render what I can see.
@@ -56,24 +56,26 @@ Remember to also add lights if u do the single Light build, else its pretty dark
 #Upload Map files into the Graphics Engine
 Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
 
-(Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - can config Quake2 for Quake 3 in netradiant options))
+(Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - u can config Quake 3 under Quake 2 in netradiant options))
 
 #Setup, Edit and Start of Map in Quake 3 Desktop
 
 Run Quake Desktop:
 Escape when asked for CD Key then press ` (tilda key), this brings up command window:
 type /map Pyramid
-It should connect to your map and u can explore - check [Troubleshooting] if not
+It should connect to your map and u can explore - check [Troubleshooting] if not.
+Note u need to crouch in some places going down the well.
 
 #Web Host Your Map
 U need to have a editor for this I use Visual studio Code :
 
 Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
+[Page that explains how to add textures - WADS]
 
 #Acknowledgements
-Id Software
-Sketchup
-Blender
-Radiants
-QuakeJs
+-Id Software
+-Sketchup
+-Blender
+-Radiants
+-QuakeJs
 
