@@ -13,7 +13,9 @@ When it comes to the pyramids of Giza there is plenty to pick from, I used one I
 
 #Upload Map files into the Graphics Engine
 
-#Setup, Edit and Starting of Map
+#Setup, Edit and Starting of Map on Desktop
+
+#Host your Architectural wonder on the internet for all to explore
 
 #Acknowledgements
 
