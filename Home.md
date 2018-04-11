@@ -1,5 +1,8 @@
 # Welcome to the GoPyramid wiki!
 
+## # Demo
+Please go to the following link for a Demo
+
 ## #The current Graphics Engine Setup
 I'm currently running the map under the Quake 3 Arena Engine, since this engine had the necessary performance, reliability, Tools and can be forked from HitHub open source. please find it under https://github.com/id-Software/Quake-III-Arena.
 For the purposes of Go Pyramid you only need the binaries, Quake 3 Arena can be obtained from a lot of places on the internet legally without any cost. I downloaded mine from http://www.oldpcgaming.net. (Note: Select the setup inside Quake 3 folder not the one in the root, think this worked on older platforms. Thhis was the original release of Quke 3 Arena and it will still ask u for a CD-Key.
