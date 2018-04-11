@@ -7,7 +7,8 @@ Next step is to download the Quake 3 Arena Point Release v 1.32 and install this
 
 Conversion of Maps from .skp (Sketcup) to .Map Files
 -I enjoy sketcup since I feel it one of the best 3D graphics editors out there, u can register and use there online version for free at ?? . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
-When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing.
+When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing. I used the this one https://3dwarehouse.sketchup.com/model/27237fdaf55dd58ff0725315050aa28f/Great-Pyramid-of-Giza-with-internal-structures-to-scale from Finnian O.
+
 
 #Create BSP files for the Map
 
