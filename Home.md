@@ -2,8 +2,8 @@
 
 !!!This page is currently being updated!!!
 
-## Demo
-Please go to the following link for a Demo : htt...
+## Explore
+htt...
 
 ## The current Graphics Engine Setup
 I'm currently running the map under the Quake 3 Arena Engine, since this engine had the necessary performance, reliability, Tools and can be forked from HitHub open source. please find it under https://github.com/id-Software/Quake-III-Arena. (TODO Fork)
@@ -12,25 +12,39 @@ Next step is to download the Quake 3 Arena Point Release v 1.32 and install this
 
 Blog refs : .....
 
-## Conversion of Maps from .skp (Sketcup) to .Map Files
+## Conversion of Maps from .skp (Sketcup) to .Stl to .Map Files
 -I enjoy Sketchup since I feel it one of the best 3D graphics editors out there, u can register and use there online version for free at www.sketchup.com . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
 When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing. I used the this one https://3dwarehouse.sketchup.com/model/27237fdaf55dd58ff0725315050aa28f/Great-Pyramid-of-Giza-with-internal-structures-to-scale from Finnian O.
 Once u loaded the Pyramid.skp file into Sketchup save it as a Pyramid.stl file.
 
-Once u got your Pyramid.stl file u need to convert it to a map file. Again plenty of apps to pick from, I decided on Blender (2.79b) since it comes with a Quake 3 map exporter plugin.
-You can get blender from here : https://www.blender.org/ and u can download the plugin from github at https://github.com/sambler/myblendercontrib/tree/master/io_scene_map to export to the map, please check the site for how to add to blender.
+Once u got your Pyramid.stl file u need to convert it to pyramid.map file. Again plenty of apps to pick from, I decided on Blender (2.79b) since it comes with a Quake 3 map exporter plugin.
+You can get blender from here : https://www.blender.org/ and u can download the plugin from github at https://github.com/sambler/myblendercontrib/tree/master/io_scene_map to export to the map, please check the site for how to add to blender + export.
 Blog refs : .....
 
 #Create BSP files for the Map
-The map file u created is now a direct translation from the sketcup file, but note that sketchup store it graphics in vertexes (collection of 3 points in space, while game graphics engines prefer brushes collection of 4 points in space, thus to be more block orientated to enhance the game play.
+The pyramid.map file u created is now a direct translation from the sketcup file, but note that sketchup store it graphics in vertexes (collection of 3 points in space, while game graphics engines prefer brushes collection of 4 points in space, thus to be more block orientated to enhance the game play.
 To Create this game play file u will need a Radiant tool of some sort to compile it into BSP format, I recommend any of the following, I used NetRadiant 1.5.. , but u can use any of the following
 Q3Radiant (Original Quake 3 Editor)
-GtkRadiant
-NetRadiant (Note all the Radiants are different GUI's on the Q3Radiant Engine - thus the Quake 3 Editor)
-Trenchbroom (Awesome editor, only 3D interface that works)
+GtkRadiant (Mostly recommended)
+NetRadiant 1.5.0n (Note all the Radiants are different GUI's on the Q3Radiant Engine - the Quake 3 Editor Engine)
+Trenchbroom (Awesome!)
 
 Net Radiant comes with a BSP exporter, but also registers your component in quake via Q3Map2(...) which is handy.
-[Need contrib on Q3Map2 here!]
+[Need details on Q3Map2 here!]
+Open the pyramid.map file in NetRadiant 
+Build Types:
+        Full Build = Single Bsp + Single Viz + Single light
+where :
+      -Bsp contains the structure (also file extension but viz and light gets added to Pyramid.bsp as well)
+      -Viz only render what I can see.
+      -Light renders the Lights
+
+Do all 3 to get full game ready in Pyramid.bsp file.
+
+Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant see example map, then put your map inside. U can then get your map going and fix these errors as u design.
+
+Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start, else the map won't start.
+
 
 #Upload Map files into the Graphics Engine
 
