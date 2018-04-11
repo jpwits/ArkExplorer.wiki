@@ -50,7 +50,7 @@ Note u will get tons of MAP LEAK errors if it is a new map, due to the conversio
 
 Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start entity, else the map won't start.
 
-(If your map from Sketchup is to big, you'll have to straigten out the skectchup map first and fix all map eleaks first, else it will probably use to much memory - [Details!!!]
+(If your map from Sketch up is to big, you'll have to straighten out the map and fix all map leaks first, else it will probably use to much memory - [Details!!!]
 
 #Upload Map files into the Graphics Engine
 Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
@@ -71,7 +71,7 @@ U need to have a editor for this I use Visual studio Code :
 Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
 
 [Page that explains how to add textures - WADS]
-['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticity, 4.Existing, 5.Bookmark]
+['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticity, 4.Existing, 5.Bookmark, 6....]
 
 #Acknowledgements
 -Id Software
