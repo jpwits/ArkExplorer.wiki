@@ -46,7 +46,7 @@ where :
 
 Do all 3 to get full game ready in Pyramid.bsp file.
 
-Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant see example map, then put your map inside. U can then get your map going and fix these errors as u design.
+Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant or copy it from the example map, then put your map inside this box. U can then get your map going in Quake 3 and fix these errors as u design.
 
 Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start entity, else the map won't start.
 
@@ -71,7 +71,7 @@ U need to have a editor for this I use Visual studio Code :
 Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
 
 [Page that explains how to add textures - WADS]
-['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticity, 4.Existing, 5.Bookmark, 6....]
+['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticate, 4.Existing, 5.Bookmark, 6.Upload, 7....]
 
 #Acknowledgements
 -Id Software
