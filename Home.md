@@ -5,6 +5,8 @@
 ## Explore
 htt...
 
+[] brackets mean to do
+[On the Desktop!!! - show section]
 ## The current Graphics Engine Setup
 I'm currently running the map under the Quake 3 Arena Engine, since this engine had the necessary performance, reliability, Tools and can be forked from HitHub open source. please find it under https://github.com/id-Software/Quake-III-Arena. (TODO Fork)
 For the purposes of Go Pyramid you only need the binaries, Quake 3 Arena can be obtained from a lot of places on the internet legally without any cost. I downloaded mine from http://www.oldpcgaming.net. (Note: Select the setup inside Quake 3 folder not the one in the root, think this worked on older platforms). This was the original release of Quake 3 Arena and it will still ask u for a CD-Key.
@@ -29,7 +31,7 @@ GtkRadiant (Mostly recommended)
 NetRadiant 1.5.0n (Note all the Radiants are different GUI's on the Q3Radiant Engine - the Quake 3 Editor Engine)
 Trenchbroom (Awesome!)
 
-Net Radiant comes with a BSP exporter, but also registers your component in quake via Q3Map2(...) which is handy.
+Net Radiant comes with a BSP exporter, but also registers your component in quake via Q3Map2(...) which is handy, it creates a Pyramid.pk3 file, which the Quake 3 engine uses.
 [Need details on Q3Map2 here!]
 Open the pyramid.map file in NetRadiant 
 Build Types:
@@ -47,10 +49,20 @@ Remember to also add lights if u do the single Light build, else its pretty dark
 
 
 #Upload Map files into the Graphics Engine
+Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
+
+(Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - can config Quake2 for Quake 3 in netradiant options))
+
+Run Quake Desktop:
+Escape when asked for CD Key then press ` (tilda key), this brings up command window:
+type /map Pyramid
+It should connect to your map and u can explore - check [Troubleshooting] if not
+
+
 
 #Setup, Edit and Start of Map in Quake 3 Desktop
 
-#Host your Architectural wonder on the internet for all to explore
+#Web Host Your Map
 
 #Acknowledgements
 
