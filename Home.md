@@ -26,7 +26,7 @@ Blog refs : .....
 * You can get blender from here : https://www.blender.org/ and u can download the plugin from github at https://github.com/sambler/myblendercontrib/tree/master/io_scene_map to export to the map, please check the site for how to add to blender + export.
 * Blog refs : .....
 
-#Create BSP files for the Map
+## Create BSP files for the Map
 * The pyramid.map file u created is now a direct translation from the sketcup file, but note that sketchup store it graphics in vertexes (collection of 3 points in space, while game graphics engines prefer brushes collection of 4 points in space, thus to be more block orientated to enhance the game play.
 * To Create this game play file u will need a Radiant tool of some sort to compile it into BSP format, I recommend any of the following, I used NetRadiant 1.5.. , but u can use any of the following
 * * Q3Radiant (Original Quake 3 Editor)
@@ -44,28 +44,28 @@ where :
       *Viz only render what I can see.
       *Light renders the Lights
 
-Do all 3 to get full game ready in Pyramid.bsp file.
+* Do all 3 to get full game ready in Pyramid.bsp file.
 
-Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant or copy it from the example map, then put your map inside this box. U can then get your map going in Quake 3 and fix these errors as u design.
+* Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant or copy it from the example map, then put your map inside this box. U can then get your map going in Quake 3 and fix these errors as u design.
 
-Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start entity, else the map won't start.
+* Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start entity, else the map won't start.
 
-(If your map from Sketch up is to big, you'll have to straighten out the map and fix all map leaks first, else it will probably use to much memory - [Details!!!]
+* (If your map from Sketch up is to big, you'll have to straighten out the map and fix all map leaks first, else it will probably use to much memory - [Details!!!]
 
-#Upload Map files into the Graphics Engine
-Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
+## Upload Map files into the Graphics Engine
+* Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
 
-(Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - u can config Quake 3 under Quake 2 in netradiant options))
+* (Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - u can config Quake 3 under Quake 2 in netradiant options))
 
-#Setup, Edit and Start of Map in Quake 3 Desktop
+## Setup, Edit and Start of Map in Quake 3 Desktop
 
-Run Quake Desktop:
+## Run Quake Desktop:
 * Escape when asked for CD Key then press ` (tilda key), this brings up command window:
 * type /map Pyramid
 * It should connect to your map and u can explore - check [Troubleshooting] if not.
 * Note u need to crouch in some places going down the well.
 
-#Web Host Your Map
+## Web Host Your Map
 * U need to have a editor for this I use Visual studio Code :
 
 * Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
@@ -73,7 +73,7 @@ Run Quake Desktop:
 [Page that explains how to add textures - WADS]
 ['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticate, 4.Existing, 5.Bookmark, 6.Upload, 7....]
 
-#Acknowledgements
+## Acknowledgements
 * Id Software
 * Sketchup
 * Blender
