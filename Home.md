@@ -1,7 +1,7 @@
 # Welcome to the GoPyramid wiki!
 
 ## # Demo
-Please go to the following link for a Demo
+Please go to the following link for a Demo :
 
 ## #The current Graphics Engine Setup
 I'm currently running the map under the Quake 3 Arena Engine, since this engine had the necessary performance, reliability, Tools and can be forked from HitHub open source. please find it under https://github.com/id-Software/Quake-III-Arena.
