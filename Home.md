@@ -57,8 +57,6 @@ where :
 
 * (Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - u can config Quake 3 under Quake 2 in netradiant options))
 
-## Setup, Edit and Start of Map in Quake 3 Desktop
-
 ## Run Quake Desktop:
 * Escape when asked for CD Key then press ` (tilda key), this brings up command window:
 * type /map Pyramid
