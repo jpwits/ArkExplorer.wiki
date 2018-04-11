@@ -5,17 +5,20 @@
 ## Explore
 htt...
 
-[] brackets mean to do
-[On the Desktop!!! - show section]
+[] brackets means to complete
+[Add pictures]
+[Add reference blogs Inline]
+
+[add heading Local]
 ## The current Graphics Engine Setup
-I'm currently running the map under the Quake 3 Arena Engine, since this engine had the necessary performance, reliability, Tools and can be forked from HitHub open source. please find it under https://github.com/id-Software/Quake-III-Arena. (TODO Fork)
+I'm currently running the map under the Quake 3 Arena Engine (https://github.com/id-Software/Quake-III-Arena), since this is just an excellent open source game graphics engine.
 For the purposes of Go Pyramid you only need the binaries, Quake 3 Arena can be obtained from a lot of places on the internet legally without any cost. I downloaded mine from http://www.oldpcgaming.net. (Note: Select the setup inside Quake 3 folder not the one in the root, think this worked on older platforms). This was the original release of Quake 3 Arena and it will still ask u for a CD-Key.
-Next step is to download the Quake 3 Arena Point Release v 1.32 and install this over the original version installed in the previous step (I got it from www.fileplanet.com).
+Next step is to download the Quake 3 Arena Point Release v 1.32 and install this on top of the original version installed in the previous step (I got mine it from www.fileplanet.com).
 
 Blog refs : .....
 
 ## Conversion of Maps from .skp (Sketcup) to .Stl to .Map Files
--I enjoy Sketchup since I feel it one of the best 3D graphics editors out there, u can register and use there online version for free at www.sketchup.com . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
+-I enjoy Sketchup since I feel it's one of the best 3D graphics editors out there, u can register and use there online version for free at www.sketchup.com . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
 When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing. I used the this one https://3dwarehouse.sketchup.com/model/27237fdaf55dd58ff0725315050aa28f/Great-Pyramid-of-Giza-with-internal-structures-to-scale from Finnian O.
 Once u loaded the Pyramid.skp file into Sketchup save it as a Pyramid.stl file.
 
@@ -45,7 +48,9 @@ Do all 3 to get full game ready in Pyramid.bsp file.
 
 Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant see example map, then put your map inside. U can then get your map going and fix these errors as u design.
 
-Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start, else the map won't start.
+Remember to also add lights if u do the single Light build, else its pretty dark when u play, also add a Player_info_start entity, else the map won't start.
+
+(If your map from Sketchup is to big, you'll have to straigten out the skectchup map first and fix all map eleaks first, else it will probably use to much memory - [Details!!!]
 
 
 #Upload Map files into the Graphics Engine
@@ -53,16 +58,22 @@ Once u got your bsp file u need to add it to the game engine, u could just copy 
 
 (Note this should auto add the map to quake,It could fail if QMap32 generated command points to game directory, instead of base, if u get some texture issue,make sure ...Radiant links to the game directory C:\Program Files\Quake III Arena - can config Quake2 for Quake 3 in netradiant options))
 
+#Setup, Edit and Start of Map in Quake 3 Desktop
+
 Run Quake Desktop:
 Escape when asked for CD Key then press ` (tilda key), this brings up command window:
 type /map Pyramid
 It should connect to your map and u can explore - check [Troubleshooting] if not
 
-
-
-#Setup, Edit and Start of Map in Quake 3 Desktop
-
 #Web Host Your Map
+U need to have a editor for this I use Visual studio Code :
+
+Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
 
 #Acknowledgements
+Id Software
+Sketchup
+Blender
+Radiants
+QuakeJs
 
