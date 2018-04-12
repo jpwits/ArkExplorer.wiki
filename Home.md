@@ -17,7 +17,7 @@ htt...
 
 Blog refs : .....
 
-## Conversion of Maps from .skp (Sketcup) to .Stl to .Map Files
+## Conversion of Maps from .skp (Sketchup) to .Stl to .Map Files
 * I enjoy Sketchup since I feel it's one of the best 3D graphics editors out there, u can register and use there online version for free at www.sketchup.com . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
 * When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing. I used the this one https://3dwarehouse.sketchup.com/model/27237fdaf55dd58ff0725315050aa28f/Great-Pyramid-of-Giza-with-internal-structures-to-scale from Finnian O.
 * Once u loaded the Pyramid.skp file into Sketch up convert it to a Pyramid.stl file.
@@ -74,13 +74,18 @@ where :
 * Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
 
 [Page that explains how to add textures - WADS]
-['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticate, 4.Existing, 5.Bookmark, 6.Upload, 7....]
+['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticate, 4.Existing, 5.Bookmark, 6.Upload, 7. JetPack, ....]
+
+## Contribute
+* In Play contribution
+* Map Contribution
+* Engine Contribution
 
 ## Acknowledgements
 * Id Software
-* Sketchup
+* Sketchup & Finnian O.
 * Blender
-* Radiants
+* Radiant(s)
 * QuakeJs
 
 [Focus on Archaeology]
