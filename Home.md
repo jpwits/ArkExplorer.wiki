@@ -55,6 +55,8 @@ where :
 
 * (If your map from Sketch up is to big, you'll have to straighten out the map and fix all map leaks first, else it will probably use to much memory - [Details!!!]
 
+* I added some cladding at the (Picture example), this is not added on the vertex, but is a brush with the picture on it overlaying the vertex wall, once all textures are in we replace the vertexes with the brushes.
+
 ## Upload Map files into the Graphics Engine
 * Once u got your bsp file u need to add it to the game engine, u could just copy it to the baseq3 folder and it should work, but we need to do setups for these [Details!!!]. Where skipping these for now and just call make .pk3 via Build Menu in NetRadiant.
 
