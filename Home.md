@@ -47,7 +47,7 @@ where :
       *Viz only render what I can see.
       *Light renders the Lights
 
-* Do all 3 to get full game ready in Pyramid.bsp file.
+* Do the single bsp and the Single Light one only to compile usable map in Quake3, the Single Viz, can only be done once we have fixed all the leaks and converted the vertexes to brushes.
 
 * Note u will get tons of MAP LEAK errors if it is a new map, due to the conversion. The Point is to Explore (Play) while u fix these errors, so for now just bypass them and build a Hollow box in GtkRadiant or copy it from the example map, then put your map inside this box. U can then get your map going in Quake 3 and fix these errors as u design.
 
