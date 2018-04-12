@@ -20,8 +20,11 @@ Blog refs : .....
 ## Conversion of Maps from .skp (Sketcup) to .Stl to .Map Files
 * I enjoy Sketchup since I feel it's one of the best 3D graphics editors out there, u can register and use there online version for free at www.sketchup.com . They also have a large set of starting samples in the 3D warehouse at https://3dwarehouse.sketchup.com/. 
 * When it comes to the pyramids of Giza there is plenty to pick from, I used one I believed will not be to heavy on graphics processing. I used the this one https://3dwarehouse.sketchup.com/model/27237fdaf55dd58ff0725315050aa28f/Great-Pyramid-of-Giza-with-internal-structures-to-scale from Finnian O.
-* Once u loaded the Pyramid.skp file into Sketchup save it as a Pyramid.stl file.
-
+* Once u loaded the Pyramid.skp file into Sketch up convert it to a Pyramid.stl file.
+* A Note of caution here, 
+** Low detail maps in Sketch up has very little details and is just a picture wrapped around a few blocks, this does show us the power of the graphics engine when it comes to textures, but we need a fair amount of details.
+** High detail maps are awesome for they contain a large amount of detail on the structure, but sometimes to much detail for a game engine to render real-time, and to convert all those vertexes to brushes could be tiresome.
+** Preferably you want a map that's somewhere in the middle, just enough detail to get u playing
 * Once u got your Pyramid.stl file u need to convert it to pyramid.map file. Again plenty of apps to pick from, I decided on Blender (2.79b) since it comes with a Quake 3 map exporter plugin.
 * You can get blender from here : https://www.blender.org/ and u can download the plugin from github at https://github.com/sambler/myblendercontrib/tree/master/io_scene_map to export to the map, please check the site for how to add to blender + export.
 * Blog refs : .....
