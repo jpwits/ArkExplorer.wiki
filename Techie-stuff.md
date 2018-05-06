@@ -88,8 +88,6 @@ where :
 ## Web Host Your Map
 * U need to have a editor for this I use Visual studio Code :
 
-* Go to GitHub project github.com/inolen/quakejs and complete, register your map [Details!!!]
-
 [Page that explains how to add textures - WADS]
 ['Weapons' in Archaeology mode: 1.Info 2.Translate 3.Authenticate, 4.Existing, 5.Bookmark, 6.Upload, 7. JetPack, ....]
 
@@ -100,10 +98,10 @@ where :
 
 ## Acknowledgements
 * Id Software
-* Sketchup & Finnian O.
+* Sketchup & Artists.
 * Blender
 * Radiant(s)
-* QuakeJs
+* quake_webgl
 
 [Focus on Archaeology]
 Edit Message
