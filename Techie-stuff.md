@@ -16,9 +16,8 @@ Home
  
     Edit mode:  
 
-# Welcome to the GoPyramid wiki!
 
-!!!This page is currently being updated!!!
+U/C!!!
 
 ## Explore
 htt...
